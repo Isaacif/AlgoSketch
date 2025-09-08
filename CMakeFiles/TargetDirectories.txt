@@ -1,3 +1,0 @@
-C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/CMakeFiles/algosketch.dir
-C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/CMakeFiles/ALL_BUILD.dir
-C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/CMakeFiles/ZERO_CHECK.dir

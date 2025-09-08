@@ -1,3 +1,0 @@
-C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64/CMakeFiles/algosketch.dir
-C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64/CMakeFiles/edit_cache.dir
-C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64/CMakeFiles/rebuild_cache.dir

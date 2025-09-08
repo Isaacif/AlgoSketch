@@ -1,6 +1,0 @@
-Package: dirent
-Version: 1.24
-Architecture: x64-windows
-Multi-Arch: same
-Abi: a2c521d8fb8afa1a8545f31741e29c40105975366c7d1b93e54576a8338f1597
-Description: Dirent is a C/C++ programming interface that allows programmers to retrieve information about files and directories under Linux/UNIX. This project provides Linux compatible Dirent interface for Microsoft Windows.
