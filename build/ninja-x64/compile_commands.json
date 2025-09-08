@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/src -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/include -isystem C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64/vcpkg_installed/x64-windows/include -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\algosketch.dir\\src\\window.cpp.obj -c C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\window.cpp",
+  "file": "C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\window.cpp",
+  "output": "CMakeFiles\\algosketch.dir\\src\\window.cpp.obj"
+},
+{
+  "directory": "C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/src -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/include -isystem C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64/vcpkg_installed/x64-windows/include -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\algosketch.dir\\src\\drawing.cpp.obj -c C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\drawing.cpp",
+  "file": "C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\drawing.cpp",
+  "output": "CMakeFiles\\algosketch.dir\\src\\drawing.cpp.obj"
+},
+{
+  "directory": "C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/src -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/include -isystem C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64/vcpkg_installed/x64-windows/include -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\algosketch.dir\\src\\sortingsc.cpp.obj -c C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\sortingsc.cpp",
+  "file": "C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\sortingsc.cpp",
+  "output": "CMakeFiles\\algosketch.dir\\src\\sortingsc.cpp.obj"
+},
+{
+  "directory": "C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/src -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/include -isystem C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64/vcpkg_installed/x64-windows/include -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\algosketch.dir\\src\\algorithms.cpp.obj -c C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\algorithms.cpp",
+  "file": "C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\algorithms.cpp",
+  "output": "CMakeFiles\\algosketch.dir\\src\\algorithms.cpp.obj"
+},
+{
+  "directory": "C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/src -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/include -isystem C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64/vcpkg_installed/x64-windows/include -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\algosketch.dir\\src\\logger.cpp.obj -c C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\logger.cpp",
+  "file": "C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\logger.cpp",
+  "output": "CMakeFiles\\algosketch.dir\\src\\logger.cpp.obj"
+},
+{
+  "directory": "C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/src -IC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/include -isystem C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/build/ninja-x64/vcpkg_installed/x64-windows/include -O0 -g -Xclang -gcodeview -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\algosketch.dir\\src\\main.cpp.obj -c C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\main.cpp",
+  "file": "C:\\Users\\isaac.lima\\Documents\\AlgoSketch\\AlgoSketch\\src\\main.cpp",
+  "output": "CMakeFiles\\algosketch.dir\\src\\main.cpp.obj"
+}
+]

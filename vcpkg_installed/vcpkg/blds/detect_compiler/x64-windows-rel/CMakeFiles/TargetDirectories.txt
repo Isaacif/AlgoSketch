@@ -1,0 +1,2 @@
+C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/vcpkg_installed/vcpkg/blds/detect_compiler/x64-windows-rel/CMakeFiles/edit_cache.dir
+C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/vcpkg_installed/vcpkg/blds/detect_compiler/x64-windows-rel/CMakeFiles/rebuild_cache.dir

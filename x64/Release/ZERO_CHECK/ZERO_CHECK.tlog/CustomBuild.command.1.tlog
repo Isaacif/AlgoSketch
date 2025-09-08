@@ -1,0 +1,10 @@
+^C:\USERS\ISAAC.LIMA\DOCUMENTS\ALGOSKETCH\ALGOSKETCH\CMAKEFILES\07C874A48CEC1556DEDE098C02AF7F08\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch -BC:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/isaac.lima/Documents/AlgoSketch/AlgoSketch/algosketch.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

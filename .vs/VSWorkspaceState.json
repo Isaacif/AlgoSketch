@@ -1,0 +1,17 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "out\\build\\msvc-x64",
+      "build\\ninja-x64"
+    ]
+  },
+  "ExpandedNodes": [
+    "",
+    "\\CMakeFiles",
+    "\\CMakeFiles\\4.1.0",
+    "\\CMakeFiles\\4.1.0\\CompilerIdCXX",
+    "\\src"
+  ],
+  "SelectedNode": "\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj",
+  "PreviewInSolutionExplorer": false
+}
